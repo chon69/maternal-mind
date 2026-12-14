@@ -1,14 +1,20 @@
-# Kimudi × Maternal Mind · Precios del ciclo de retiros
+# «Mente y cuerpo en la crianza» · Precios del ciclo de retiros
 
 Primera propuesta, 14 de diciembre de 2026. Para Chon y Rosa, y para negociar con Kimudi.
 
 ## El formato
 
-- **Sesión 0** (presentación, 1 h 30): por invitación a madres creadoras de contenido. Gratuita. La organiza
-  Kimudi y no cuesta nada. Si les gusta, ellas deciden si lo cuentan en sus redes; no se les pide.
-- **Ciclo:** 4 retiros de unas 4 h, en **dos bloques de 2 retiros seguidos**, con **un mes aproximado
-  entre bloques**. Microprácticas de integración entre retiros.
-- **Facilitan:** Chon (Maternal Mind) y Rosa (yoga/pilates).
+- **Nombre (provisional):** «Mente y cuerpo en la crianza».
+- **Quién lo hace:** una colaboración entre Chon y Rosa; no es un producto de Maternal Mind como tal.
+  **Kimudi**, comunidad de crianza respetuosa, nos abre las puertas de su «casa».
+- **Sesión 0** (presentación, 1 h 30): un **miércoles por la mañana** de marzo, antes de Semana Santa
+  (vacaciones escolares del 19 al 29 de marzo). Por invitación a madres creadoras de contenido. Gratuita.
+  La organiza Kimudi y no cuesta nada. Si les gusta, ellas deciden si lo cuentan en sus redes; no se les
+  pide.
+- **Ciclo:** 4 retiros de unas 4 h, en **dos bloques de 2 retiros seguidos**: **sábados 17 y 24 de abril**
+  y **sábados 22 y 29 de mayo de 2027**. Evita Semana Santa y el final de curso. Microprácticas de
+  integración entre retiros.
+- **Facilitan:** Chon (mindfulness y compartir) y Rosa (yoga/pilates).
 - **Lugar:** Kimudi, Pozuelo de Alarcón.
 - **Plazas:** 10–12, máximo 15.
 - **En el descanso:** infusión y tentempié breve.
