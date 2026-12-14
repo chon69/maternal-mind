@@ -361,7 +361,7 @@ Antes de terminar, os invito a quedaros un momento con algo de esta hora que os 
   - Chon: pediatra, IBCLC, Maternal Mind.
   - Rosa: instructora de yoga y pilates, con formación en MBSR.
   - Kimudi: centro de crianza respetuosa. *[¿Lo presenta alguien del centro?]*
-- **Qué es el proyecto:** *[formato, fechas, número de encuentros, precio: pendiente]*. Se puede nombrar el recorrido en una sola frase: volver al cuerpo y a la respiración, aprender a estar con lo difícil, tratarnos con ternura y cultivar lo esencial.
+- **Qué es el proyecto:** *[formato, fechas, número de encuentros: pendiente]*. Se puede nombrar el recorrido en una sola frase: volver al cuerpo y a la respiración, aprender a estar con lo difícil, tratarnos con ternura y cultivar lo esencial.
 - **La tarjeta:** se entrega aquí. *[Ver «Material para entregar».]*
 - **Frase semilla**, como despedida:
 
