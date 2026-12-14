@@ -1,4 +1,6 @@
-# Kimudi × Maternal Mind · Sesión 0
+# Mente y cuerpo en la crianza · Sesión 0
+
+Una colaboración de Rosa y Chon (Maternal Mind), en casa de Kimudi
 
 **Una pausa para volver a ti · sesión de presentación**
 
@@ -37,7 +39,7 @@ Que cada madre viva una pausa real de presencia, con el cuerpo y con la respirac
 - Tratarse con un poco más de ternura mientras se practica (retiro 3, presente en las manos sobre el cuerpo y en la forma de volver).
 - Cerrar desde el saboreo de lo vivido y desde lo que se cultiva con paciencia (retiro 4).
 - Practicar dos veces la misma práctica breve, para que se la puedan llevar.
-- Conocer el proyecto común de Kimudi, Rosa y Maternal Mind.
+- Conocer el proyecto de Rosa y Chon (Maternal Mind), que hacemos en casa de Kimudi.
 
 ## Cómo aparecen los cuatro retiros
 
@@ -360,8 +362,8 @@ Antes de terminar, os invito a quedaros un momento con algo de esta hora que os 
 - **Quiénes somos**, una frase cada una:
   - Chon: pediatra, IBCLC, Maternal Mind.
   - Rosa: instructora de yoga y pilates, con formación en MBSR.
-  - Kimudi: centro de crianza respetuosa. *[¿Lo presenta alguien del centro?]*
-- **Qué es el proyecto:** *[formato, fechas, número de encuentros: pendiente]*. Se puede nombrar el recorrido en una sola frase: volver al cuerpo y a la respiración, aprender a estar con lo difícil, tratarnos con ternura y cultivar lo esencial.
+  - Kimudi: comunidad de crianza respetuosa que nos abre las puertas de su casa. *[¿Lo presenta alguien del centro?]*
+- **Qué es el proyecto:** «Mente y cuerpo en la crianza», un ciclo de Rosa y Chon. *[formato, fechas, número de encuentros: pendiente]*. Se puede nombrar el recorrido en una sola frase: volver al cuerpo y a la respiración, aprender a estar con lo difícil, tratarnos con ternura y cultivar lo esencial.
 - **La tarjeta:** se entrega aquí. *[Ver «Material para entregar».]*
 - **Frase semilla**, como despedida:
 
@@ -414,7 +416,7 @@ Pedid consentimiento de imagen antes de empezar, también para las fotos en las 
 
 > Respirar para volver, volver para habitarte.
 
-Kimudi × Maternal Mind *[logos]*
+Mente y cuerpo en la crianza · Rosa y Maternal Mind, en casa de Kimudi *[logos]*
 
 **Cara B · Tres minutos para volver a ti**
 
