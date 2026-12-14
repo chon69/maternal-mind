@@ -10,7 +10,7 @@ Documento de facilitación + material para entregar
 
 | Duración | Formato | Aforo |
 |---|---|---|
-| 4 h · 10:00–14:00 | Parejas + grupo | Hasta 16 personas |
+| 4 h · 10:00–14:00 | Parejas + grupo | Unas 6 madres |
 
 ---
 
@@ -61,13 +61,30 @@ Los guiones de abajo llevan ya escrito qué decir en cada caso, en un recuadro *
 
 ## Escaleta operativa
 
-| Hora | Bloque | Contenido |
-|---|---|---|
-| 10:00–11:00 | Bloque 1 | Llegada, bienvenida, hilo rojo, movimiento suave y espacio de respiración afectuosa. |
-| 11:00–12:10 | Bloque 2 | Historia «El libro sagrado», teoría breve, meditación de la montaña y compartir en pareja. |
-| 12:10–12:25 | Descanso | Pausa larga para agua, baño, estirarse o descansar. |
-| 12:25–13:20 | Bloque 3 | Poema «Mi alma me habló», journaling meditativo, escucha en pareja e integración. |
-| 13:20–14:00 | Bloque 4 | Movimiento suave de cierre en círculo, la actitud que me llevo, ronda, frase semilla y propuesta para casa. |
+Con 6 no sobra tiempo para meter más contenido: sobra para dar **más silencio y turnos más largos**. Por eso no hay ninguna práctica añadida; se alargan la respiración, el cuaderno, la escucha en pareja y las rondas.
+
+| Hora | Qué |
+|---|---|
+| 10:00–10:05 | Bienvenida |
+| 10:05–10:20 | Hilo rojo |
+| 10:20–10:35 | Movimiento suave de llegada |
+| 10:35–10:55 | Espacio de respiración afectuosa |
+| 10:55–11:00 | Nombrar las actitudes · margen |
+| 11:00–11:10 | «El libro sagrado» |
+| 11:10–11:15 | Modo hacer y modo ser |
+| 11:15–11:40 | Meditación de la montaña |
+| 11:40–11:55 | Parejas: compartir la montaña (6 min por turno) |
+| 11:55–12:10 | Eco en grupo: una frase o dos cada una |
+| 12:10–12:25 | Descanso |
+| 12:25–12:32 | Poema «Mi alma me habló» |
+| 12:32–12:50 | Journaling meditativo |
+| 12:50–13:10 | Escucha en pareja (8 min por turno + devolución) |
+| 13:10–13:20 | Integración |
+| 13:20–13:28 | Movimiento suave de cierre en círculo |
+| 13:28–13:33 | La actitud que me llevo |
+| 13:33–13:50 | Ronda de cierre |
+| 13:50–13:55 | Cierre y frase semilla |
+| 13:55–14:00 | Propuesta para casa + aviso de los mensajes del mes |
 
 ## Teoría breve del retiro
 
@@ -129,7 +146,7 @@ Y mientras os movéis, una sola pregunta: ¿cómo está el cuerpo hoy? Hoy, no c
 
 ## 4. Espacio de respiración afectuosa
 
-**Duración orientativa:** 15 minutos.
+**Duración orientativa:** 20 minutos.
 
 **Objetivo:** que la respiración se viva como ancla y como refugio, y que la práctica acerque a la experiencia interna de este momento.
 
@@ -187,7 +204,7 @@ Todo tú, aquí, respirando.
 
 Y quédate un momento así, sin hacer nada.
 
-*[Silencio, 30-60 segundos]*
+*[Silencio, 1-2 minutos]*
 
 Poco a poco, si tienes los ojos cerrados, puedes ir abriéndolos.
 
@@ -267,7 +284,7 @@ Mindfulness nos recuerda también el modo ser: estar, escuchar, habitar lo que y
 
 ## 7. Meditación de la montaña
 
-**Duración orientativa:** 20 minutos.
+**Duración orientativa:** 25 minutos.
 
 **Objetivo:** ofrecer una imagen de estabilidad interna que no hay que construir, sino reconocer. Es la práctica que sostiene la historia del libro sagrado: si la sabiduría ya está dentro, la montaña es la forma de sentirlo en el cuerpo.
 
@@ -313,7 +330,7 @@ Y hay algo en ti que ha estado ahí durante todas esas estaciones. No intacto. N
 
 Esto no va de que no te afecte lo que pasa. Va de que hay algo debajo del tiempo que hace. Y ese algo eres tú.
 
-*[Silencio largo, 1-2 minutos]*
+*[Silencio largo, 2 minutos]*
 
 Y poco a poco, deja que la imagen de la montaña se vaya diluyendo, y quédate solo con tu cuerpo sentado aquí.
 
@@ -329,7 +346,7 @@ Y cuando quieras, vuelve a la sala.
 
 ## 8. Formación de parejas y compartir del bloque 2
 
-**Formato:** primero en pareja, luego eco grupal breve. Las parejas se forman aquí y se mantienen durante todo el retiro.
+**Formato:** primero en pareja, 6 minutos por turno; luego eco en grupo, en el que con 6 caben todas: una frase o dos cada una. Las parejas se forman aquí y se mantienen durante todo el retiro.
 
 **Guion sugerido**
 
@@ -461,7 +478,7 @@ La invitación es muy sencilla y muy importante: hablar desde lo que está vivo 
 
 Y hoy esto pide un cuidado extra, porque no estáis compartiendo con alguien que os conoce. Quien escucha: no interrumpas, no corrijas, no compares con lo tuyo y no digas «a mí también me pasa». Tu único trabajo es sostener. Puede parecer poco. Es lo más difícil y lo más valioso que vas a hacer hoy.
 
-Una persona hablará unos minutos y la otra escuchará. Después devolverá algo muy sencillo: ¿Qué he escuchado de verdad en ti? Luego cambiaréis los roles.
+Una persona hablará unos ocho minutos y la otra escuchará. Después devolverá algo muy sencillo: ¿Qué he escuchado de verdad en ti? Luego cambiaréis los roles.
 
 > **Al cerrar, para nombrar**
 >
@@ -477,7 +494,7 @@ No hace falta compartir en grupo lo hablado. Basta con reconocer internamente lo
 
 > **Este bloque está a falta de tu decisión.** El movimiento relacional original queda aparcado (ver anexo). Lo que sigue es la propuesta para cubrir los 40 minutos sin volver al problema de la intimidad con desconocidas.
 
-## 13. Movimiento suave de cierre, en círculo · ~10 min · PROPUESTA
+## 13. Movimiento suave de cierre, en círculo · ~8 min · PROPUESTA
 
 **Por qué así:** mantiene el cuerpo en el cierre —que era lo bueno del movimiento relacional— pero sin pareja, sin contacto y sin tener que sostener la mirada de nadie. Todas de pie en círculo, mirando al centro. Cada una se mueve para sí; lo compartido es el ritmo, no el contacto.
 
@@ -517,15 +534,19 @@ No la que suene mejor: la que os falte.
 
 Si os apetece, escribidla en una palabra en vuestro cuaderno y llevadla a casa.
 
-## 15. Ronda de cierre · ~12 min
+## 15. Ronda de cierre · ~17 min
 
 **Guion sugerido**
 
-Vamos a hacer una ronda muy breve. Una palabra o una frase corta, empezando por: «Hoy me llevo…».
+Vamos a hacer una última ronda. Hoy somos pocas, así que hay tiempo para que cada una hable sin prisa. Dos cosas, las dos cortas.
 
-*[Con 16 personas, avisa de que es una frase, no un resumen. Si no lo dices, la ronda se come el cierre.]*
+La primera: «Hoy me llevo…».
 
-## 16. Cierre final del retiro · ~8 min
+La segunda: la actitud que habéis elegido, y un momento concreto de vuestra semana en el que creéis que os va a hacer falta. Un momento real: la hora del desayuno, la vuelta del trabajo, una conversación que tenéis pendiente.
+
+*[Unos dos minutos y medio por persona. No resumas lo que dice cada una: basta con «gracias» y pasar a la siguiente.]*
+
+## 16. Cierre final del retiro · ~5 min
 
 **Guion sugerido**
 
@@ -566,11 +587,19 @@ Por eso el guion dice dos veces que la montaña sí cambia y que esto no va de q
 
 ## Sobre el bloque 1
 
-Es el bloque que más se alarga. La bienvenida y el hilo rojo con dieciséis personas se comen cuarenta minutos si te descuidas, y entonces la práctica de respiración se queda en cinco minutos y pierde todo el sentido. Cronométrate: hilo rojo cerrado a las 10:25, movimiento a las 10:40, práctica de 10:40 a 11:00.
+Con seis el hilo rojo no se come la mañana, pero el riesgo es el contrario: que se convierta en una charla. Cada una habla una vez y pasa el hilo. Cronómetro: hilo cerrado a las 10:20, movimiento a las 10:35, respiración de 10:35 a 10:55.
 
 ## Sobre las parejas
 
-Se forman al final del bloque 2 y se mantienen toda la mañana. Dar continuidad a la escucha importa más que variar de persona: en cuatro horas no da tiempo a construir confianza dos veces. Con dieciséis personas son ocho parejas; si el número es impar, haz un trío y alarga un poco ese turno.
+Con seis son tres parejas, que se forman al final del bloque 2 y se mantienen toda la mañana. Dar continuidad a la escucha importa más que variar de persona: en cuatro horas no da tiempo a construir confianza dos veces. Si han venido dos que se conocen, invítalas con naturalidad a separarse: «hoy os propongo escucharos con alguien nuevo». Si al final son cinco o siete, haz un trío y dale un turno más. Tú no entras en ninguna pareja: sostienes la sala.
+
+## Sobre el grupo pequeño
+
+Con seis el silencio se oye más. No lo rellenes. Y si viene alguna madre de los círculos, puede tender a conversar, porque es lo que conoce contigo. Devuélvela a la práctica con amabilidad y sin señalarla: en el retiro se habla menos y se está mucho.
+
+## Sobre la actitud elegida
+
+Los mensajes del mes vuelven a «la actitud que elegiste», sin nombrarla. No hace falta que apuntes cuál eligió cada una: basta con que ella la tenga escrita en su cuaderno.
 
 ## Sobre el hilo rojo
 
