@@ -16,8 +16,8 @@ Documento de facilitación · **primer borrador**
 
 | Facilita | Rol |
 |---|---|
-| **Chon** (Maternal Mind) | Bienvenida, prácticas de mindfulness, compartires, integración y cierre |
-| **Rosa** | Las dos prácticas de movimiento consciente (yoga y pilates) |
+| **Chon** (Maternal Mind) | Bienvenida, respiración, primer compartir, metáfora y cierre |
+| **Rosa** | Las dos prácticas de movimiento consciente (yoga y pilates), segundo compartir e integración |
 
 ---
 
@@ -67,8 +67,8 @@ Nota: la metáfora de roca o arena procede del guion del retiro 3, pero aquí se
 | 32–42 | **4.** Compartir en grupo | Chon |
 | 42–45 | **5.** Metáfora: roca o arena | Chon |
 | 45–57 | **6.** Movimiento consciente · Resistir o aflojar | Rosa |
-| 57–64 | **7.** Compartir en grupo | Chon |
-| 64–75 | **8.** Integración, tumbadas, con la práctica de tres minutos dentro | Chon |
+| 57–64 | **7.** Compartir en grupo | Rosa |
+| 64–75 | **8.** Integración, tumbadas, con la práctica de tres minutos dentro | Rosa |
 | 75–81 | **9.** «Las semillas de bambú» y ronda «Hoy me llevo…» | Chon |
 | 81–88 | **10.** El proyecto, la tarjeta y la frase semilla | Ambas |
 | 88–90 | Margen y foto de grupo | — |
@@ -245,7 +245,7 @@ Ahora no vamos a pensarlo. Lo vamos a sentir en el cuerpo.
 
 ---
 
-## 7. Compartir en grupo · ~7 min · Chon
+## 7. Compartir en grupo · ~7 min · Rosa
 
 **Guion sugerido**
 
@@ -265,7 +265,7 @@ Antes de pasar a la última práctica, compartimos un poco más. Esta vez, si qu
 
 ---
 
-## 8. Integración, tumbadas · ~11 min · Chon
+## 8. Integración, tumbadas · ~11 min · Rosa
 
 **Objetivo:** recoger todo lo vivido en el cuerpo y practicar por segunda vez el espacio de respiración, ahora en su versión de tres minutos, para que se lo lleven.
 
