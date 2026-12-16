@@ -113,7 +113,7 @@ Mirad un momento esta red. A veces no vemos las redes que nos sostienen. Hoy hem
 
 **Esta sección la completa Rosa.** Aquí solo están la intención y lo que la une al resto de la sesión.
 
-**Intención:** pasar del modo hacer, con el que llegan (coche, prisas, casa), a estar en el cuerpo. Se trata de mover para notar, no para ejercitar.
+**Intención:** llegar al momento presente a través del cuerpo. Se trata de mover para notar, no para ejercitar.
 
 **Claves que conectan con lo que viene:**
 - Llevar la atención a la respiración en movimiento: las costillas que se abren y el vientre que se mueve. Es el puente con la práctica 3.
@@ -218,12 +218,16 @@ Hace de puente hacia el movimiento de Rosa. Chon abre la imagen y Rosa la lleva 
 
 Hay una imagen muy sencilla que nos puede acompañar en lo que viene.
 
-Cuando aparece algo difícil, como un llanto que no para, una noche sin dormir o un día que se tuerce, muchas veces nos volvemos **roca**: rígidas, tensas, apretadas. La rigidez da una sensación momentánea de fuerza, pero muchas veces también nos quiebra por dentro.
+Cuando aparece algo difícil, como un llanto que no para, una noche sin dormir o un día que se tuerce, muchas veces nos volvemos **roca**: rígidas, tensas, apretadas. La rigidez da una sensación momentánea de fuerza.
 
 *[Opcional, una frase. Trae la metáfora de las flechas del retiro 2:]*
 *A veces el dolor llega solo. Pero luego nosotras le añadimos algo: «esto no debería pasar», «no puedo con esto», «una buena madre no se sentiría así». Es como dispararnos una segunda flecha. Y la roca suele venir con ella.*
 
-La otra posibilidad no es derrumbarnos. Es volvernos un poco más **arena**: algo que cede, que se adapta, que no necesita endurecerse para sostener.
+Pensad en el agua del mar cuando choca contra la roca. La roca parece más fuerte: no se mueve, aguanta. Pero ola tras ola, el agua la va desgastando. Lo que se resiste a todo acaba desgastándose.
+
+Y luego el agua llega a la **arena**. La arena no la frena ni la combate: la acoge. Cede, se moja, cambia de forma… y sigue ahí. No necesita endurecerse para sostener.
+
+La otra posibilidad no es derrumbarnos. Es volvernos un poco más arena.
 
 Ahora no vamos a pensarlo. Lo vamos a sentir en el cuerpo.
 
@@ -360,7 +364,7 @@ Antes de terminar, os invito a quedaros un momento con algo de esta hora que os 
 **Pendiente de concretar entre Chon, Rosa y Kimudi.** Contenido mínimo:
 
 - **Quiénes somos**, una frase cada una:
-  - Chon: pediatra, IBCLC, Maternal Mind.
+  - Chon: pediatra, instructora de mindfulness y de intervenciones basadas en mindfulness, y guía de círculos de maternidad consciente (Maternal Mind).
   - Rosa: instructora de yoga y pilates, con formación en MBSR.
   - Kimudi: comunidad de crianza respetuosa que nos abre las puertas de su casa. *[¿Lo presenta alguien del centro?]*
 - **Qué es el proyecto:** «Mente y cuerpo en la crianza», un ciclo de Rosa y Chon. *[formato, fechas, número de encuentros: pendiente]*. Se puede nombrar el recorrido en una sola frase: volver al cuerpo y a la respiración, aprender a estar con lo difícil, tratarnos con ternura y cultivar lo esencial.
